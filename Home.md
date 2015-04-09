@@ -11,3 +11,11 @@ cmake ../src
 make
 ./conduit buildtest
 ```
+
+Ensure you have the following also installed on your system:
+
+- CUDA
+- OpenCV
+- OpenGL
+- GLUT
+- ffmpeg
