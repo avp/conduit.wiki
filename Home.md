@@ -20,3 +20,11 @@ Ensure you have the following also installed on your system:
 - OpenGL
 - GLUT
 - ffmpeg
+
+## Runmodes
+
+```
+./conduit buildtest
+./conduit playvideo file.mp4
+./conduit render
+```
