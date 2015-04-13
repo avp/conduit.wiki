@@ -7,6 +7,7 @@ To do this, just use the `buildtest` runmode.
 git clone git@github.com:avp/conduit
 cd conduit
 mkdir build
+cd build
 cmake ../src
 make
 ./conduit buildtest
