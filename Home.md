@@ -20,6 +20,7 @@ Ensure you have the following also installed on your system:
 - OpenGL
 - GLUT
 - GLEW
+- GLM
 - Oculus SDK
 - ffmpeg
 
