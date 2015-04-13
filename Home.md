@@ -19,6 +19,8 @@ Ensure you have the following also installed on your system:
 - OpenCV
 - OpenGL
 - GLUT
+- GLEW
+- Oculus SDK
 - ffmpeg
 
 ## Runmodes
