@@ -15,13 +15,13 @@ make
 
 Ensure you have the following also installed on your system:
 
-- CUDA
-- OpenCV
+- CUDA [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
+- OpenCV (brew install opencv)
 - OpenGL
 - GLUT
-- GLEW
-- GLM
-- Oculus SDK
+- GLEW (brew install glew)
+- GLM (brew install glm)
+- Oculus SDK [https://developer.oculus.com/downloads/](https://developer.oculus.com/downloads/)
 - ffmpeg
 
 ## Runmodes
