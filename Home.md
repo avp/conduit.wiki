@@ -29,5 +29,6 @@ Ensure you have the following also installed on your system:
 ```
 ./conduit buildtest
 ./conduit playvideo file.mp4
-./conduit render
+./conduit render file.mp4
+./conduit cylinderwarp file.mp4
 ```
