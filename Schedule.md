@@ -1,13 +1,15 @@
 These are all when things are due; they may be completed earlier.
 Unless specified, everything due at 11:59pm
 
-**Fri, Apr 24**
+# Week 3
+
+## Fri, Apr 24
 Greg:
 - Profile video decoding
 - Test only streaming parts in view
 - Test ffmpeg, see if it decodes faster
 
-**Sat, Apr 25**
+## Sat, Apr 25
 
 Greg: Test project on GHC machines
 - Find at least one machine of each graphics card type as indicated in Asst 2, and document its location, if we can switch to its graphics, and if it can run our code so far
@@ -18,7 +20,7 @@ Greg:
 - Better way to stream video to OpenGL -- framebuffers
 
 
-**Sun, Apr 26**
+## Sun, Apr 26
 
 Greg:
 - Finish up previous stuff.
@@ -35,33 +37,32 @@ https://www.cs.utexas.edu/~teammco/misc/udp_video/ (apparently the code doesn't 
 
 - Keep in mind that we'll need full-duplex communication, not just server->client: video, but also client->server: here's where I'm looking
 
+# Week 4 (Sun, Apr 26 - Sat, May 2) 
 
-==================== Week 4 (Sun, Apr 26 - Sat, May 2) ====================
-
-**Monday**
+## Monday
 Exam
 
-**Tuesday**
+## Tuesday
 Greg:
 - Help Aakash with server if needed, work on local implementation and view-optimization
 - Schedule meeting with Vivek
 - Find more ways to relate this project to 418 -- read over final part of http://15418.courses.cs.cmu.edu/spring2015/article/10
 - Design a testing harness?
 
-**Thursday**
+## Thursday
 Aakash: Finish implementing server-client set up. It can now stream videos.
 Greg: help with server-client.
 
-**Friday**
+## Friday
 Greg:
 - Integrate server-client set up with Oculus code.
 - Create testing harness.
 - Plan out next week
 
 
-==================== Week 5 (Sun, May 3 - Sat, May 9) =====================
+# Week 5 (Sun, May 3 - Sat, May 9)
 
-**Sunday**
+## Sunday
 Greg:
 - read up on foveated rendering
 - create testing harness
@@ -72,18 +73,23 @@ Both: start Advanced view-optimization
 2) Predict where the head will be when it receives the packet (should be available via Oculus)
 3) Other stuff Carmack said
 
-**Wednesday**
+## Wednesday
 Both: Make it better! Finish everything up!
 
 Write outline of project page for judges
 
+## Thursday
+Both: make writeup
 
-**Fri, May 8th **
+## Fri, May 8th
 
 11:59pm: Project pages are made available to judges for finalist selection.
 
-==================== Week 6 (Sun, May 10 - Mon, May 11) ====================
+# Week 6 (Sun, May 10 - Mon, May 11) 
 
-Sun May 10th (noon) -- Finalists announced, presentation time sign ups
+## Sun May 10th 
+Noon: Finalists announced, presentation time sign ups
 
-Mon May 11th -- Parallelism Competition (8:30am-11:30am) / Final Report Due at 11:59pm
+## Mon May 11th
+8:30am-11:30am: Parallelism Competition
+11:59pm: Final Report Due
