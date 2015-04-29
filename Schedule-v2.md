@@ -4,7 +4,8 @@ Greg
 * Respond to code reviews
 * Test angle tracking with Oculus
 * Install linux + set up Oculus
-* Think of more things to do / 
+* Help Aakash with cuda
+* Think of more things to do 
 
 Aakash
 * Research the best way for decoding and processing video files. It's probably on the GPU. Create a short list of our options, and the pros and cons of each. If it doesn't look like you're finding anything good and feasible in 2 hours, let me know what you've found, and then we should probably email Kayvon and continue searching.
