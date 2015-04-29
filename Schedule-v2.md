@@ -18,4 +18,4 @@ Actually, it looks like exactly what we want. Still look into some other stuff f
 
 "Applications can decode video streams on the GPU into Video Memory, and also *apply a post processing stage on the uncompressed video surfaces with CUDA*. CUDA supports I/O transfers of video surfaces to system memory using CUDA’s fast asynchronous uploads and read-backs. For display, *CUDA supports native graphics interoperability, enabling the application to render the video generated surfaces using a 3D API such as OpenGL (Windows and Linux)*..."
 
-Note: if our video isn't in a format supported by this, simply use a tool like Handbrake to transcode it to one that is.
+Note: if our video isn't in a format supported by this, simply use a tool like Handbrake to transcode it to one that is. Also, H.264 is apparently the best? So use that? It'd be cool to include in our final presentation how we chose the best video codec
