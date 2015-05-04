@@ -21,6 +21,7 @@ Ensure you have the following also installed on your system:
 - GLUT
 - GLEW (brew install glew)
 - GLM (brew install glm)
+- SDL2
 - Oculus SDK [https://developer.oculus.com/downloads/](https://developer.oculus.com/downloads/)
 - ffmpeg
 
